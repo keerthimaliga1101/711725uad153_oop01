@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:09:41Z",
+  "generated_at": "2026-12-17T09:10:12Z",
   "installation_id": "3f92cd2f-6588-4f4f-babe-c57b63490ea9",
   "integrity_flags": [],
-  "log_head_hash": "8e7674511203ce0ffadee030806ffb467a6f75f35579d20b7d8abd05a2ea50c4",
-  "log_head_seq": 72,
-  "previous_commit": "e9f239e9b4c4c857ac43268c6888929f405ed4f5",
-  "previous_snapshot_hash": "b4be0260a6e8eba7535bbd39beb5fd17f52bb709566b4689cb55806d7e45b3a5",
+  "log_head_hash": "a776e81794fd0ef6c25794de038c6370252fa4f6dda9a084e79d9eb17c94db59",
+  "log_head_seq": 73,
+  "previous_commit": "3a08330c8ebf854e740b5f1da2301fd4e3bbb2db",
+  "previous_snapshot_hash": "3ba02a89eea264fac8ecc6b1d9645fe3a1b0c2c6804a9f31270ddd2be627269d",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "3b6b85df-5e7b-4a43-8065-d657833e27e3",
+  "snapshot_id": "8e72c623-9fce-4725-a854-35f6db3118bf",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -492,9 +492,12 @@
           },
           {
             "activity_id": "m4-fix-abstract",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m4-library-step4",
@@ -551,7 +554,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 6,
+        "activities_passed": 7,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m4-polymorphism-abstraction"
@@ -765,7 +768,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 279
+    "xp_total": 285
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -779,6 +782,7 @@
     "work/m3-inheritance/m3-mixin.py",
     "work/m3-inheritance/m3-payroll.py",
     "work/m3-inheritance/m3-unique-list.py",
+    "work/m4-polymorphism-abstraction/m4-fix-abstract.py",
     "work/m4-polymorphism-abstraction/m4-shapes.py"
   ]
 }
